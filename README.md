@@ -3,6 +3,8 @@
 Go over to my own Git server @ https://xw3.org/hanez! 
 
 I use GitHub only for collaboration in other projects and mirroring stuff from my own Git server.
+
+You can support my work @ https://ko-fi.com/johannesf . This will help me keep my work going on... Thank you! ✨
 <!--
 [![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://vshymanskyy.github.io/StandWithUkraine)
 
