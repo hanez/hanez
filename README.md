@@ -8,7 +8,7 @@ You can support my work @ https://ko-fi.com/johannesf . This will help me keep m
 
 Top projects:
 
-- [murx](/hanezmurx/)
+- [murx](https://github.com/hanez/murx/)
 
 
 <!--
