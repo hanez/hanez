@@ -6,9 +6,31 @@ I use GitHub only for collaboration in other projects and mirroring stuff from m
 
 You can support my work @ https://ko-fi.com/johannesf . This will help me keep my work going on... Thank you! ✨
 
-Top projects:
+Some projects:
 
-- [murx](https://github.com/hanez/murx/)
+- [murx](https://github.com/hanez/murx/) - An ultra-minimalist, single-file, terminal multiplexer.
+- [irc9](https://github.com/hanez/irc9/) - A very simple terminal IRC client.
+- [tuxrecord](https://github.com/hanez/tuxrecord) - A simple Linux/ALSA (libasound) command line audio capture utility.
+- [chkusr](https://github.com/hanez/chkusr) - A set of programs to verify information about a user on PAM/UNIX based systems.
+- [fun](https://github.com/hanez/fun) - The programming language that makes you have fun!
+- [pcsc-for-php](https://github.com/pcsc-for-php/pcsc) - An implementation of the PC/SC SCard API for PHP.
+- [home](https://github.com/hanez/home) - dotfiles - This repository contains my complete configuration for awesome, Mango, Vim, Zsh etc...
+- [foo](https://github.com/hanez/foo) - A clean example with lot of comments that shows how ACE/RCE/RCX and shellcode execution works and how SUID binaries can be exploited to get a root shell.
+- [libooc](https://github.com/hanez/libooc) - A tiny C library for object-oriented programming using ordinary C structs and function-pointer vtables.
+- [Xtea](https://github.com/hanez/Xtea) - A program that executes a given command or program after a given time if no X11 keyboard or mouse input happend in the given time. 
+- [splunk-docker](https://github.com/hanez/splunk-docker) - This is a docker-compose.yml file for setting up Splunk as a syslog server for your network on your localhost within a few seconds...
+- [rusty](https://github.com/hanez/rusty) - My Rust hack environment in a Docker container.
+- [xw3](https://github.com/hanez/xw3) - A framework for building static web based applications using a CGI and JavaScript to implement dynamic features. The static website generator we use is Jekyll. 
+- [xw3-cgi](https://github.com/hanez/xw3-cgi) - The CGI from the xw3 project.
+- [xw3-lib](https://github.com/hanez/xw3-lib) - The libs from the xw3.org project.
+- [hanez.slim.theme](https://github.com/hanez/hanez.slim.theme) - My theme for SLiM (Simple Login Manager) - SLiM is a graphical login manager for X11.
+- [man2book](https://github.com/hanez/man2book) - A tool to create a custom book of installed man pages or a selection of manpage sections and pages.
+- [Passkey](https://github.com/hanez/Passkey) - A Digispark based password store. Next generation will be based on an RP2040...
+- [fgg](https://github.com/hanez/fgg) - A free gallery generator for static site generators like Hugo, Jekyll, Nikola etc. using Flickr as data source.
+- [arduino](https://github.com/hanez/arduino) - All my Arduino stuff... mostly many years old but updates will follow regularly...
+- [arduino1.0.5](https://github.com/hanez/arduino1.0.5) - Code for the Arduino IDE version 1.0.5.
+
+
 
 
 <!--
