@@ -6,7 +6,9 @@ I use GitHub only for collaboration in other projects and mirroring stuff from m
 
 You can support my work @ https://ko-fi.com/johannesf . This will help me keep my work going on... Thank you! ✨
 
-Some projects:
+### Some projects 🔭
+
+Always take a look at [https://hanez.org/projects/](https://hanez.org/projects/) to see what I am currently are working on and to see each project's state.
 
 - [murx](https://github.com/hanez/murx/) - An ultra-minimalist, single-file, terminal multiplexer.
 - [irc9](https://github.com/hanez/irc9/) - A very simple terminal IRC client.
@@ -29,8 +31,6 @@ Some projects:
 - [fgg](https://github.com/hanez/fgg) - A free gallery generator for static site generators like Hugo, Jekyll, Nikola etc. using Flickr as data source.
 - [arduino](https://github.com/hanez/arduino) - All my Arduino stuff... mostly many years old but updates will follow regularly...
 - [arduino1.0.5](https://github.com/hanez/arduino1.0.5) - Code for the Arduino IDE version 1.0.5.
-
-Always take a look at [https://hanez.org/projects/](https://hanez.org/projects/) to see what I am currently are working on and to see each project's state.
 
 <!--
 [![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://vshymanskyy.github.io/StandWithUkraine)
