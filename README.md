@@ -30,14 +30,12 @@ Some projects:
 - [arduino](https://github.com/hanez/arduino) - All my Arduino stuff... mostly many years old but updates will follow regularly...
 - [arduino1.0.5](https://github.com/hanez/arduino1.0.5) - Code for the Arduino IDE version 1.0.5.
 
-
-
+Alwys tka e alook at [https://hanez.org/projects/](https://hanez.org/projects/) to see what I am currently are working on and to see each project's state.
 
 <!--
 [![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://vshymanskyy.github.io/StandWithUkraine)
 
 ![hanez's Stats](https://github-readme-stats.vercel.app/api?username=hanez&theme=nord&show_icons=true&hide_border=false&count_private=false)
-
 
 [![hanez's GitHub stats](https://github-readme-stats.vercel.app/api?username=hanez&show_icons=true&hide_title=false&include_all_commits=true&count_private=true)](#)
 
