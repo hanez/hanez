@@ -10,12 +10,17 @@ You can support my work @ https://ko-fi.com/johannesf . This will help me keep m
 
 Always take a look at [https://hanez.org/projects/](https://hanez.org/projects/) to see what I am currently are working on and to see each project's state.
 
+#### Primary
+
 - [murx](https://github.com/hanez/murx/) - An ultra-minimalist, single-file, terminal multiplexer.
 - [irc9](https://github.com/hanez/irc9/) - A very simple terminal IRC client.
+- [fun](https://github.com/hanez/fun) - The programming language that makes you have fun!
 - [tuxrecord](https://github.com/hanez/tuxrecord) - A simple Linux/ALSA (libasound) command line audio capture utility.
 - [chkusr](https://github.com/hanez/chkusr) - A set of programs to verify information about a user on PAM/UNIX based systems.
-- [fun](https://github.com/hanez/fun) - The programming language that makes you have fun!
 - [pcsc-for-php](https://github.com/pcsc-for-php/pcsc) - An implementation of the PC/SC SCard API for PHP.
+
+#### Secondary
+
 - [home](https://github.com/hanez/home) - dotfiles - This repository contains my complete configuration for awesome, Mango, Vim, Zsh etc...
 - [foo](https://github.com/hanez/foo) - A clean example with lot of comments that shows how ACE/RCE/RCX and shellcode execution works and how SUID binaries can be exploited to get a root shell.
 - [libooc](https://github.com/hanez/libooc) - A tiny C library for object-oriented programming using ordinary C structs and function-pointer vtables.
