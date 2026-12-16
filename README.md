@@ -18,6 +18,7 @@ Always take a look at [https://hanez.org/projects/](https://hanez.org/projects/)
 - [tuxrecord](https://github.com/hanez/tuxrecord) - A simple Linux/ALSA (libasound) command line audio capture utility.
 - [chkusr](https://github.com/hanez/chkusr) - A set of programs to verify information about a user on PAM/UNIX based systems.
 - [pcsc-for-php](https://github.com/pcsc-for-php/pcsc) - An implementation of the PC/SC SCard API for PHP.
+- [zynk](https://github.com/hanez/zynk) - An IRC bot in C. Features a key-value store backed by SQLite3, weather lookups via wttr.in, stock quotes, calculator, time, user tracking, and AI-powered replies.
 
 #### Secondary
 
