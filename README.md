@@ -30,7 +30,7 @@ Always take a look at [https://hanez.org/projects/](https://hanez.org/projects/)
 - [rusty](https://github.com/hanez/rusty) - My Rust hack environment in a Docker container.
 - [xw3](https://github.com/hanez/xw3) - A framework for building static web based applications using a CGI and JavaScript to implement dynamic features. The static website generator we use is Jekyll. 
 - [xw3-cgi](https://github.com/hanez/xw3-cgi) - The CGI from the xw3 project.
-- [xw3-lib](https://github.com/hanez/xw3-lib) - The libs from the xw3.org project.
+- [xw3-lib](https://github.com/hanez/xw3-lib) - The libs from the xw3 project.
 - [hanez.slim.theme](https://github.com/hanez/hanez.slim.theme) - My theme for SLiM (Simple Login Manager) - SLiM is a graphical login manager for X11.
 - [man2book](https://github.com/hanez/man2book) - A tool to create a custom book of installed man pages or a selection of manpage sections and pages.
 - [Passkey](https://github.com/hanez/Passkey) - A Digispark based password store. Next generation will be based on an RP2040...
