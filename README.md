@@ -12,6 +12,8 @@ Always take a look at [https://hanez.org/projects/](https://hanez.org/projects/)
 
 All projects are mirrored from [https://xw3.org](https://xw3.org) except [pcsc-for-php](https://github.com/pcsc-for-php/).
 
+My preferred licenses are Apache-2.0 and MIT.
+
 #### Primary
 
 - [murx](https://github.com/hanez/murx/) - An ultra-minimalist, single-file, terminal multiplexer.
