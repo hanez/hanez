@@ -8,8 +8,6 @@ You can support my work @ https://ko-fi.com/johannesf . This will help me keep m
 
 ### Some projects 🔭
 
-Always take a look at [https://hanez.org/projects/](https://hanez.org/projects/) to see what I am currently are working on and to see each project's state.
-
 All projects are mirrored from [https://xw3.org](https://xw3.org) except [pcsc-for-php](https://github.com/pcsc-for-php/).
 
 My preferred licenses are Apache-2.0 and MIT.
